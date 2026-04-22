@@ -1,7 +1,7 @@
 /**
  * Citizen embed loader — include after a mount point:
  *
- * <div id="citizen-widget" data-market-id="covid19"></div>
+ * <div id="citizen-widget" data-market-id="epstein-cia-mossad"></div>
  * <script src="https://www.thecitizen.io/widget.js" async></script>
  *
  * Optional: data-base-url, data-ref, data-theme (light|dark), data-min-height, data-height, data-title
@@ -30,7 +30,7 @@
     var marketId = opts.marketId;
     if (!marketId) {
       console.warn(
-        "[Citizen widget] Missing data-market-id on container (e.g. <div id=\"citizen-widget\" data-market-id=\"covid19\">)."
+        "[Citizen widget] Missing data-market-id on container (e.g. <div id=\"citizen-widget\" data-market-id=\"epstein-cia-mossad\">)."
       );
       return;
     }

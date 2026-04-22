@@ -124,7 +124,7 @@ const FeaturedMarket = ({ market, probs }: { market: Market; probs: { yes: numbe
       }}
     >
       <div className="flex flex-col lg:flex-row gap-5">
-        {market.id !== "jfk" && market.id !== "covid19" && (
+        {market.image ? (
           <div className="lg:w-2/5">
             <Image
               src={market.image}
@@ -134,7 +134,7 @@ const FeaturedMarket = ({ market, probs }: { market: Market; probs: { yes: numbe
               className="w-full h-52 md:h-64 lg:h-60 rounded-xl object-cover object-top"
             />
           </div>
-        )}
+        ) : null}
         <div className="flex-1 flex flex-col justify-between">
           <div>
             <h2 className="text-lg md:text-xl font-bold text-gray-900 mb-2">

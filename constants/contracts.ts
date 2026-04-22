@@ -268,7 +268,7 @@ export function getContractsForMarket(marketId: string) {
         outcome1PositionId: "71226290096252067581285629648336995324141243340652304533540652151956232685208", // Yes
         outcome2PositionId: "113421302367171696969861912860096314580872080487022862883618672561264857104737", // No
       };
-    case 'covid19':
+    case 'epstein-cia-mossad':
       return {
         marketContract: childhoodScheduleMarketContract,
         conditionalTokensContract: childhoodScheduleConditionalTokensContract,

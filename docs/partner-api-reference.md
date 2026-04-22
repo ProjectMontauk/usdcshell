@@ -39,7 +39,7 @@ With `embed=1`:
 
 ```html
 <iframe
-  src="https://www.thecitizen.io/markets/covid19?embed=1"
+  src="https://www.thecitizen.io/markets/epstein-cia-mossad?embed=1"
   title="Citizen market"
   style="width:100%;min-height:720px;border:0"
   allow="clipboard-write"
@@ -60,7 +60,7 @@ Production URL (use your canonical host, e.g. `https://www.thecitizen.io/widget.
 ```html
 <div
   id="citizen-widget"
-  data-market-id="covid19"
+  data-market-id="epstein-cia-mossad"
   data-ref="bitchute"
   data-min-height="800px"
 ></div>
@@ -81,7 +81,7 @@ Production URL (use your canonical host, e.g. `https://www.thecitizen.io/widget.
 
 ```html
 <div data-citizen-widget data-market-id="fluoride"></div>
-<div data-citizen-widget data-market-id="covid19"></div>
+<div data-citizen-widget data-market-id="epstein-cia-mossad"></div>
 <script src="https://www.thecitizen.io/widget.js" async></script>
 ```
 
@@ -100,7 +100,7 @@ Framing rules (**`frame-ancestors`** in `next.config.ts`) still apply to the par
 | Field | Type | Notes |
 |-------|------|--------|
 | `id` | number | Primary key |
-| `marketId` | string | e.g. `covid19` |
+| `marketId` | string | e.g. `epstein-cia-mossad` |
 | `type` | string | `yes` or `no` |
 | `title` | string | |
 | `url` | string \| null | |
